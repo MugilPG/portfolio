@@ -45,6 +45,7 @@ section{padding:76px 0}section.alt{background:var(--bg2)}
 .eyebrow{color:var(--b);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
 h2{font-size:clamp(28px,4vw,40px);margin:6px 0 30px;letter-spacing:-.5px}
 .g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.g.pg{grid-template-columns:repeat(2,1fr)}@media(max-width:700px){.g.pg{grid-template-columns:1fr}}
 .c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.25s}
 .c:hover{transform:translateY(-4px);border-color:var(--a);box-shadow:0 16px 40px var(--glow)}
 .c h3{font-size:19px;margin-bottom:4px}.d{color:var(--mut);font-size:13px}
@@ -132,10 +133,11 @@ footer{padding:30px 0;color:var(--mut);text-align:center;font-size:14px;border-t
 <div class="c rv"><div class="ic">💳</div><h3>Project 2 · Payments platform</h3><div class="d">Claude · GitHub Copilot</div><ul><li>Developed Playwright (C#) scripts faster with Claude and Copilot.</li><li>Used AI to validate flows, data checks and edge cases.</li><li>Reviewed, ran and fixed every generated script before use.</li></ul></div>
 <div class="c rv"><div class="ic">🧠</div><h3>My own AI test generator</h3><div class="d">Node.js · Claude API</div><ul><li>Turns a user story into coverage analysis and test cases.</li><li>A validation step checks the output before any code is written.</li><li>Generates Playwright C# tests that use my framework only.</li></ul></div>
 </div></div></section>
-<section id="projects"><div class="w"><div class="eyebrow">Projects</div><h2>Things I built on my own</h2><div class="g">
+<section id="projects"><div class="w"><div class="eyebrow">Projects</div><h2>Things I built on my own</h2><div class="g pg">
 <div class="c rv"><div class="ic">⚙️</div><h3>Playwright C# DSL Framework</h3><div class="d">C# · .NET 8 · Playwright · NUnit · GitHub Actions · Azure DevOps</div><p style="color:var(--mut);margin:10px 0 14px">A layered test framework with a fluent DSL for UI and REST API tests, parallel-safe fixtures, per-environment config, JSON-driven workflow journeys (shopping and payment lifecycle flows with negative cases), an AI test generator that turns user stories into reviewed test cases and C# tests, and a risk-based quality gate for pipelines.</p><a href="https://github.com/MugilPG/playwright-csharp-dsl-framework" target="_blank" rel="noopener">View on GitHub →</a></div>
 <div class="c rv"><div class="ic">🧩</div><h3>Selenium TestNG Framework</h3><div class="d">Java 17 · Selenium 4 · TestNG · Maven · ExtentReports</div><p style="color:var(--mut);margin:10px 0 14px">Page Object Model framework with reusable business flows with JSON-driven workflows, a shared actions library, retry analyzer, parallel runs, HTML reports with failure screenshots and a smoke/regression suite split.</p><a href="https://github.com/MugilPG/selenium-testng-framework" target="_blank" rel="noopener">View on GitHub →</a></div>
 <div class="c rv"><div class="ic">🎓</div><h3>QA Academy</h3><div class="d">Website · Windows app · Android app</div><p style="color:var(--mut);margin:10px 0 14px">A free learning platform that takes people from manual testing to test automation, with lessons and hands-on labs. Non-commercial, no ads.</p><a href="https://mugilpg.github.io/qa-academy/" target="_blank" rel="noopener">Open QA Academy →</a></div>
+<div class="c rv"><div class="ic">🧰</div><h3>QuickDesk</h3><div class="d">JavaScript · WebAssembly · Electron · Capacitor · PWA</div><p style="color:var(--mut);margin:10px 0 14px">A free, offline file-tools app for PDF, Word, PowerPoint, images, audio and video. Edit text and pictures inside PDFs, make documents and slides, compress videos of any size. Everything runs on your device, nothing is uploaded. One code base for the website, Windows app and Android app.</p><a href="https://github.com/MugilPG/QuickDesk" target="_blank" rel="noopener">View on GitHub →</a></div>
 </div></div></section>
 
 <section id="education" class="alt"><div class="w"><div class="eyebrow">Education</div><h2>Learning</h2><div class="g">
